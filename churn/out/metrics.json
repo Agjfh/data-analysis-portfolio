@@ -1,0 +1,22 @@
+{
+  "customers": 7043,
+  "churn_rate": 0.2653698707936959,
+  "churn_month_to_month": 0.4270967741935484,
+  "churn_two_year": 0.02831858407079646,
+  "churn_first_year": 0.47438243366880145,
+  "churn_49_72": 0.09513175524787852,
+  "churn_fiber": 0.4189276485788114,
+  "churn_echeck": 0.4528541226215645,
+  "best_model": "Logistic Regression",
+  "cv_auc": 0.845993938597194,
+  "test_auc": 0.841501976284585,
+  "recall": 0.7834224598930482,
+  "precision": 0.504302925989673,
+  "top20_capture": 0.49732620320855614,
+  "top20_lift": 2.484867447946296,
+  "top_drivers": [
+    "tenure",
+    "InternetService",
+    "MonthlyCharges"
+  ]
+}
