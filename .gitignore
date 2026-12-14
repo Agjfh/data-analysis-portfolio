@@ -1,0 +1,8 @@
+# local tooling and private files — not part of the public portfolio
+.venv/
+_tmp/
+_pipcache/
+_build/
+presence/
+*/data/
+.ipynb_checkpoints/
