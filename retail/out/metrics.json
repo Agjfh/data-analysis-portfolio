@@ -1,0 +1,29 @@
+{
+  "period": "01 Dec 2010 \u2013 09 Dec 2011",
+  "revenue": 9710101.389999999,
+  "orders": 19533,
+  "customers": 4321,
+  "products": 3907,
+  "countries": 38,
+  "avg_order_value": 497.11264987457116,
+  "clean_rows": 517347,
+  "raw_rows": 541909,
+  "peak_month": "November 2011",
+  "peak_revenue": 1428156.8800000001,
+  "sep_nov_share_2011": 0.4099456748443015,
+  "uk_share": 0.8471355632260805,
+  "top_intl": [
+    "Netherlands",
+    "EIRE",
+    "Germany"
+  ],
+  "top10_share": 0.0805314217218488,
+  "products_for_80": 848,
+  "n_products": 3907,
+  "busiest_day": "Thursday",
+  "busiest_hour": 12,
+  "champions_customers_share": 0.25827354778986344,
+  "champions_revenue_share": 0.6863822847358824,
+  "at_risk_customers": 650,
+  "at_risk_revenue": 707057.11
+}
